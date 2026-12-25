@@ -1,0 +1,9 @@
+# Physical banknotes and readers
+
+Banknotes and digital currency are primary; coins and minting presses deferred. Proposed denominations 1, 2, 5, 10, 20, 50, 100, 200, 500 ANT, subject to purchasing power and unit economics. Proposed 100 fractional units per ANT; digital change or lawful symmetric cash rounding. No finalized designs.
+
+Compare cotton, polymer and hybrid substrates for durability, environmental exposure, folding, manufacturing yield and authentication accuracy. Research a proprietary conductive physical fingerprint (PUF), serial registry, visual/tactile and machine-readable security features. Optional RFID only if challenge-response and privacy requirements are satisfied. No assertion of unclonability. Independent validation of false acceptance/rejection, aging, reproducibility, calibration and adversarial resistance. Publish interfaces and assurance results, not confidential manufacturing recipes or enrollment templates.
+
+Product families: Antoninianus Physical; Verify Retail (merchant), Verify Bank (teller/redemption), Verify Embedded (OEM/ATM), Verify Industrial (sorting), Mint (enrollment, QA, issuance, retirement). Reference reader uses MCU, optional FPGA, precision analog front end, optical sensors, secure element, signed registry snapshots, tamper monitoring and calibration. C/Ada/C++ firmware, Zephyr or bare metal; hardware-in-loop tests and secure update/rollback controls.
+
+Outsource secure printing, substrates, inks and electronics assembly initially. Retain specifications, authentication protocol, firmware, registry, monetary rules and core IP. Separate reserve custody and independent audits. Only non-redeemable clearly marked specimens before legal authorization. Revisit coins only if circulation demand, low-denomination economics and reader integration justify a separate program.
